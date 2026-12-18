@@ -1,4 +1,4 @@
-# Krishna & Pramey — wedding invitation site
+# Pramey & Krishna — wedding invitation site
 
 Files
 - `wedding.json` – all text, dates, venues, map links and events, keyed by screen (opening, hero, countdown, events, blessings, thankYou).
