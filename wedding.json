@@ -216,6 +216,7 @@
     "thankYou": {
       "eyebrow": "With best compliments",
       "title": "Thank You",
+      "hashtag": "#our_Pक_story",
       "message": "We look forward to celebrating these precious moments with you.",
       "signoff": "With love, gratitude, and warm regards,",
       "from": {
@@ -229,6 +230,6 @@
   },
   "share": {
     "label": "Share the invitation",
-    "text": "You're invited to the wedding of Dr. Pramey Gohil & Dr. Krishna Chauhan · 30–31 January 2027, Vadodara"
+    "text": "You're invited to the wedding of Dr. Pramey Gohil & Dr. Krishna Chauhan · 30–31 January 2027, Vadodara · #our_Pक_story"
   }
 }

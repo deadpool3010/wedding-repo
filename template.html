@@ -1,4 +1,5 @@
 <title>Pramey &amp; Krishna</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description"
   content="Wedding invitation of Dr. Krishna Chauhan and Dr. Pramey Gohil · 30–31 January 2027 · Vadodara">
@@ -313,6 +314,12 @@
     width: 26px;
     height: 26px;
     color: var(--gold)
+  }
+
+  .medallion .logo {
+    width: 46%;
+    height: auto;
+    margin-top: 4px
   }
 
   .medallion .ini {
@@ -1244,6 +1251,15 @@
     line-height: 1.1
   }
 
+  .hashtag {
+    font-family: var(--f-serif);
+    font-weight: 500;
+    font-size: 1.15rem;
+    letter-spacing: .02em;
+    color: var(--sage-deep);
+    margin-top: 6px
+  }
+
   .signoff {
     font-style: italic;
     color: var(--ink-soft)
@@ -1892,10 +1908,7 @@
   <div class="gate-invocation" id="g-invocation"></div>
   <div class="gate-mandala" id="g-mandala" aria-hidden="true"></div>
   <button class="medallion" id="openBtn" aria-label="Open the invitation">
-    <svg class="om" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
-      <path d="M12 2.5l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.2 6.4 19.5l1.5-6.3L3 9l6.4-.5z" />
-    </svg>
-    <span class="ini" id="g-ini"></span>
+    <img class="logo" src="assets/logo.png" alt="Pramey and Krishna monogram">
     <span class="bar"></span>
     <span class="tap" id="g-tap"></span>
   </button>
@@ -2173,6 +2186,7 @@
       <h2 class="reveal" id="t-title"></h2>
       <p class="reveal" id="t-msg"></p>
       <div class="pair reveal" id="t-pair"></div>
+      <div class="hashtag reveal" id="t-hashtag"></div>
       <div class="signoff reveal" id="t-signoff"></div>
       <div class="family reveal" id="t-family"></div>
       <div class="from reveal" id="t-from"></div>
@@ -2703,7 +2717,6 @@
 
       // gate text
       $("#g-invocation").textContent = S.opening.invocation;
-      $("#g-ini").innerHTML = `${esc(S.opening.initialOne)}<b>&amp;</b>${esc(S.opening.initialTwo)}`;
       $("#g-tap").textContent = S.opening.tapLabel;
 
       // hero
@@ -2756,6 +2769,7 @@
       const T = S.thankYou;
       $("#t-eyebrow").textContent = T.eyebrow; $("#t-title").textContent = T.title; $("#t-msg").textContent = T.message;
       $("#t-pair").innerHTML = `${esc(C.groom.name)} <span style="font-size:.6em">&amp;</span> ${esc(C.bride.name)}`;
+      if (T.hashtag) $("#t-hashtag").textContent = T.hashtag; else $("#t-hashtag").remove();
       $("#t-signoff").textContent = T.signoff; $("#t-family").textContent = D.meta.hostFamily;
       const F = T.from || {};
       const tel = (F.phone || "").replace(/[^\d+]/g, "");
@@ -3122,8 +3136,14 @@
         c.fillStyle = "#5A3A12"; c.textAlign = "center";
         c.font = `600 13px Jost, sans-serif`; c.fillText(K.scratchHint.toUpperCase().split("").join(String.fromCharCode(8202)), cx, cy + 130);
         c.font = `italic 500 16px "Cormorant Garamond", serif`; c.fillText(K.scratchSub, cx, cy + 154);
-        c.font = `400 54px "Pinyon Script", cursive`; c.fillText(INI || "P & K", cx, cy + 18);
+        if (logo.complete && logo.naturalWidth) {
+          const h = 76, w = h * logo.naturalWidth / logo.naturalHeight;
+          c.drawImage(logo, cx - w / 2, cy - h / 2, w, h);
+        } else { c.font = `400 54px "Pinyon Script", cursive`; c.fillText(INI || "P & K", cx, cy + 18); }
       }
+      const logo = new Image();
+      logo.onload = () => { if (!revealed) paint(); };
+      logo.src = "assets/logo.png";
       document.fonts && document.fonts.ready.then(() => { if (!revealed) paint(); });
       paint();
       addEventListener("resize", () => { if (!revealed) paint(); });
