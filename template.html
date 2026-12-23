@@ -590,8 +590,16 @@
     margin-top: 4px
   }
 
+  .names > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    max-width: 100%
+  }
+
   .names .script {
-    font-size: clamp(4rem, 20vw, 6.2rem);
+    font-size: clamp(3.4rem, 18vw, 6.2rem);
     color: var(--mauve-deep);
     padding: 0 .1em
   }
@@ -608,10 +616,12 @@
     display: block;
     font-family: var(--f-label);
     font-size: .66rem;
-    letter-spacing: .24em;
+    letter-spacing: .12em;
+    line-height: 1.5;
+    text-align: left;
+    white-space: pre-line;
     text-transform: uppercase;
-    color: var(--ink-soft);
-    margin-top: 6px
+    color: var(--ink-soft)
   }
 
   .parents {
@@ -2723,8 +2733,8 @@
       const H = S.hero;
       $("#h-blessing").textContent = H.blessing;
       $("#h-eyebrow").textContent = H.eyebrow;
-      $("#h-bride").textContent = C.bride.name; $("#h-bride-c").textContent = `Dr. · ${C.bride.credentials}`;
-      $("#h-groom").textContent = C.groom.name; $("#h-groom-c").textContent = `Dr. · ${C.groom.credentials}`;
+      $("#h-bride").textContent = C.bride.name; $("#h-bride-c").textContent = `Dr.\n${C.bride.credentials.replace(" & ", "\n& ")}`;
+      $("#h-groom").textContent = C.groom.name; $("#h-groom-c").textContent = `Dr.\n${C.groom.credentials.replace(" & ", "\n& ")}`;
       $("#h-bp").textContent = C.bride.parents; $("#h-gp").textContent = C.groom.parents;
       $("#h-intro").textContent = H.intro + " " + H.invite;
       $("#h-date").textContent = H.dateLine;
