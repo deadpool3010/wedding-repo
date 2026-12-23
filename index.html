@@ -630,18 +630,10 @@
   }
 
   .parents {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    width: 100%;
-    max-width: 440px;
-    font-size: .92rem;
+    margin: 10px 0 8px;
+    font-size: 1.02rem;
     color: var(--ink-soft);
     font-style: italic
-  }
-
-  .parents div {
-    min-width: 0
   }
 
   .date-chip {
@@ -1974,12 +1966,10 @@
       <div class="eyebrow reveal" id="h-eyebrow"></div>
       <div class="names reveal">
         <div><span class="script" id="h-groom"></span><small id="h-groom-c"></small></div>
+        <p class="parents" id="h-gp"></p>
         <span class="amp">&amp;</span>
         <div><span class="script" id="h-bride"></span><small id="h-bride-c"></small></div>
-      </div>
-      <div class="parents reveal">
-        <div id="h-gp"></div>
-        <div id="h-bp"></div>
+        <p class="parents" id="h-bp"></p>
       </div>
       <p class="lede reveal" id="h-intro"></p>
       <div class="date-chip reveal" id="h-date"></div>
