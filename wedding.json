@@ -1,22 +1,24 @@
 {
   "meta": {
-    "pageTitle": "Pramey & Krishna",
+    "pageTitle": "Dr. Pramey & Dr. Krishna",
     "timezone": "Asia/Kolkata",
     "hostFamily": "The Gohil Family"
   },
   "music": {
     "enabled": true,
-    "title": "Auspicious Shehnai & Sitar",
-    "src": ""
+    "title": "Taaj",
+    "src": "assets/taaj.mp3"
   },
   "couple": {
     "bride": {
+      "title": "Dr.",
       "name": "Krishna",
       "fullName": "Dr. Krishna Chauhan",
       "credentials": "M.S. Obs. & Gyn.",
       "parents": "D/O Mrs. Geeta & Mr. Shailesh Chauhan"
     },
     "groom": {
+      "title": "Dr.",
       "name": "Pramey",
       "fullName": "Dr. Pramey Gohil",
       "credentials": "M.S. Ortho.",
@@ -176,7 +178,7 @@
     "mehndi": {
       "eyebrow": "A mehndi tradition",
       "title": "Find the Groom's Name",
-      "intro": "Pramey's name is hidden somewhere in Krishna's mehndi. Can you spot it? Tap where you see it.",
+      "intro": "Dr. Pramey's name is hidden somewhere in Dr. Krishna's mehndi. Can you spot it? Tap where you see it.",
       "start": "Read the words hidden on the fingers…",
       "giveUp": "Give up? Show me",
       "win": "You found it! “Pramey” was hidden on the ring finger.",
