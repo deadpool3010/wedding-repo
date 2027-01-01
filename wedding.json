@@ -4,6 +4,11 @@
     "timezone": "Asia/Kolkata",
     "hostFamily": "The Gohil Family"
   },
+  "routes": {
+    "groom/wedding-events": ["ganesh-haldi", "musical-evening"],
+    "groom/wedding": ["wedding-day"],
+    "groom": ["ganesh-haldi", "musical-evening", "wedding-day"]
+  },
   "music": {
     "enabled": true,
     "title": "Taaj",
@@ -46,14 +51,6 @@
       },
       "locationLabel": "Know the location",
       "backgroundImage": ""
-    },
-    "couple": {
-      "eyebrow": "Two hearts, one journey",
-      "title": "The Groom & The Bride",
-      "hint": "Tap the groom or the bride",
-      "button": "Exchange the Varmala",
-      "buttonAfter": "Shower blessings",
-      "caption": "Two souls, one beautiful journey"
     },
     "countdown": {
       "eyebrow": "Counting the days",
@@ -173,26 +170,6 @@
             "end": "2027-01-31T15:00:00+05:30"
           }
         }
-      ]
-    },
-    "mehndi": {
-      "eyebrow": "A mehndi tradition",
-      "title": "Find the Groom's Name",
-      "intro": "Dr. Pramey's name is hidden somewhere in Dr. Krishna's mehndi. Can you spot it? Tap where you see it.",
-      "start": "Read the words hidden on the fingers…",
-      "giveUp": "Give up? Show me",
-      "win": "You found it! “Pramey” was hidden on the ring finger.",
-      "misses": [
-        "Not there… look again!",
-        "That’s not his name!",
-        "Read the words on the fingers carefully…",
-        "Try the ring finger 💍"
-      ],
-      "decoys": [
-        "Shubh",
-        "Prem",
-        null,
-        "Laabh"
       ]
     },
     "blessings": {

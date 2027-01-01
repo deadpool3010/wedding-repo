@@ -16,3 +16,9 @@ Music:
 - Autoplays gracefully when the user taps "Tap to open" on the gate cover (meeting modern browser user-gesture requirements).
 - Floating gold music toggle button in the bottom-right corner with dancing sound waves and gentle pulsing animations to pause or play at any time.
 - Optional custom song: set `"src": "assets/your-music.mp3"` under `"music"` in `wedding.json` to play an MP3 instead.
+
+Routes (separate invitation links):
+- `routes` in `wedding.json` maps a path to the event ids shown there. `build.py` writes each one to `<path>/index.html`.
+- `/groom/wedding-events/` – Ganesh Sthapana & Haldi, Musical Evening; `/groom/wedding/` – wedding ceremony only; `/groom/` – all events. `/` also shows all events.
+- Route pages use baked-in data only, so always run `python3 build.py` after editing the JSON.
+- Bride's side text and events live in `wedding-bride.json` (`meta.brideFirst` puts her name first): `/bride/wedding-events/` – Ganesh Sthapana & Haldi, Grah Shanti, Musical Evening; `/bride/wedding/` – wedding ceremony only; `/bride/` – all events.
